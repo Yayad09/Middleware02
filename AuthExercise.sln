@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthApi", "AuthApi\AuthApi.csproj", "{FBA75A00-2010-4D2F-A982-A189F88F1857}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthClient", "AuthClient\AuthClient.csproj", "{77EBB39A-B101-4351-8B50-385B9690BD16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBA75A00-2010-4D2F-A982-A189F88F1857}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBA75A00-2010-4D2F-A982-A189F88F1857}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBA75A00-2010-4D2F-A982-A189F88F1857}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBA75A00-2010-4D2F-A982-A189F88F1857}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77EBB39A-B101-4351-8B50-385B9690BD16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77EBB39A-B101-4351-8B50-385B9690BD16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77EBB39A-B101-4351-8B50-385B9690BD16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77EBB39A-B101-4351-8B50-385B9690BD16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

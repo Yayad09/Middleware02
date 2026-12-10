@@ -1,0 +1,39 @@
+@host = http://localhost:5000
+
+### 1. Login bob (bon mot de passe) -> 200 + token
+# @name loginBob
+POST {{host}}/api/login
+Content-Type: application/json
+
+{ "nomUtilisateur": "bob", "motDePasse": "Bob2026!" }
+
+### 2. Login avec mauvais mot de passe -> 401
+POST {{host}}/api/login
+Content-Type: application/json
+
+{ "nomUtilisateur": "bob", "motDePasse": "mauvais" }
+
+### 3. Profil de bob (token de la requête 1) -> 200
+GET {{host}}/api/profil
+Authorization: Bearer {{loginBob.response.body.$.token}}
+
+### 4. bob sur une route admin -> 403
+GET {{host}}/api/admin/utilisateurs
+Authorization: Bearer {{loginBob.response.body.$.token}}
+
+### 5. Profil sans token -> 401
+GET {{host}}/api/profil
+
+### 6. Route publique, aucun en-tête -> 200
+GET {{host}}/api/public
+
+### 7. Login alice (admin)
+# @name loginAlice
+POST {{host}}/api/login
+Content-Type: application/json
+
+{ "nomUtilisateur": "alice", "motDePasse": "Admin123!" }
+
+### 8. alice sur une route admin -> 200
+GET {{host}}/api/admin/utilisateurs
+Authorization: Bearer {{loginAlice.response.body.$.token}}
